@@ -1,0 +1,20 @@
+[
+  {
+    "id": "6fe4dccd-d2ff-4cd1-a707-f7a273e41d4f",
+    "name": "Amira Khelil",
+    "email": "amira@gmail.com",
+    "password": "abc123"
+  },
+  {
+    "id": "cf603a20-4492-437a-a9aa-19d68fe0a39c",
+    "name": "Arwa hadj mbarek",
+    "email": "arwahm@gmail.com",
+    "password": "123456*"
+  },
+  {
+    "id": "5805c898-b74e-47f5-8433-808c27493c51",
+    "name": "Sana Updated",
+    "email": "sana.updated@gmail.com",
+    "password": "newpass456"
+  }
+]
